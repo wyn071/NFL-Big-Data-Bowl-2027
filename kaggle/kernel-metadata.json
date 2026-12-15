@@ -1,0 +1,14 @@
+{
+  "id": "sheenocon/what-the-combine-misses-about-pass-rushers",
+  "title": "What the Combine Misses About Pass Rushers",
+  "code_file": "dl-burst-2soe.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["nfl-big-data-bowl-2027"],
+  "kernel_sources": [],
+  "model_sources": []
+}
